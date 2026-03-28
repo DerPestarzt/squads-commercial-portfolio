@@ -1,0 +1,66 @@
+name: finance-autopilot-squad
+version: 1.0.0
+slashPrefix: finAutopilot
+entry_agent: finance-chief
+description: >
+  Automates financial reconciliation, forecasting with 3-scenario projections,
+  financial reporting (DRE/Income Statement, Balance Sheet, Cash Flow),
+  anomaly detection in financial data, and budget variance analysis.
+  Designed for startups and growing companies seeking financial clarity.
+author: Synkra
+
+agents:
+  - finance-chief
+  - reconciler
+  - forecaster
+  - report-builder
+  - anomaly-detector
+
+tasks:
+  - reconciliation
+  - financial-forecast
+  - generate-report
+  - anomaly-detection
+  - budget-analysis
+
+workflows:
+  - month-end-close
+  - quick-forecast
+
+guardrails:
+  tier: 2
+  level: ELEVATED
+  disclaimer_required: true
+
+metadata:
+  category: finance
+  tags:
+    - reconciliation
+    - forecasting
+    - financial-reporting
+    - anomaly-detection
+    - budget-analysis
+    - IFRS
+    - cash-flow
+  pricing: $59.99
+
+aios:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  agents:
+    - finance-chief.md
+    - reconciler.md
+    - forecaster.md
+    - report-builder.md
+    - anomaly-detector.md
+  tasks:
+    - reconciliation.md
+    - financial-forecast.md
+    - generate-report.md
+    - anomaly-detection.md
+    - budget-analysis.md
+  workflows:
+    - month-end-close.md
+    - quick-forecast.md

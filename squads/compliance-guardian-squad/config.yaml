@@ -1,0 +1,44 @@
+regulations:
+  - LGPD
+  - GDPR
+  - SOX
+  - HIPAA
+  - PCI-DSS
+
+organization_type: startup
+industry: technology
+jurisdiction: BR
+
+data_categories:
+  - personal_data
+  - sensitive_personal_data
+  - financial_data
+  - health_data
+  - biometric_data
+  - children_data
+  - employee_data
+  - customer_data
+
+language: en
+output_format: markdown
+
+audit:
+  severity_levels:
+    - CRITICAL
+    - HIGH
+    - MEDIUM
+    - LOW
+    - INFORMATIONAL
+  max_findings_per_report: 100
+  include_remediation: true
+  include_risk_matrix: true
+
+dpia:
+  model: ANPD_ICO
+  include_risk_assessment: true
+  include_mitigation_measures: true
+
+policy:
+  include_version_control: true
+  include_review_dates: true
+  mandatory_sections: true

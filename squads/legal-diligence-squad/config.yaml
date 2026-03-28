@@ -1,0 +1,72 @@
+jurisdiction: BR
+practice_area: corporate
+deal_type: M&A
+document_language: en
+industry: technology
+analysis_depth: standard
+output_format: markdown
+
+risk_assessment:
+  likelihood_scale:
+    - VERY_LOW
+    - LOW
+    - MEDIUM
+    - HIGH
+    - VERY_HIGH
+  impact_scale:
+    - NEGLIGIBLE
+    - MINOR
+    - MODERATE
+    - MAJOR
+    - CRITICAL
+  materiality_threshold: MODERATE
+  deal_breaker_threshold: HIGH
+
+due_diligence:
+  categories:
+    - corporate
+    - financial
+    - intellectual_property
+    - employment
+    - litigation
+    - regulatory
+    - tax
+    - environmental
+    - real_estate
+    - insurance
+  max_findings_per_category: 50
+  include_risk_matrix: true
+  include_recommendations: true
+
+contract_analysis:
+  clause_types:
+    - change_of_control
+    - non_compete
+    - indemnification
+    - termination
+    - liability_limitation
+    - confidentiality
+    - representations_warranties
+    - governing_law
+    - dispute_resolution
+    - force_majeure
+  risk_levels:
+    - CRITICAL
+    - HIGH
+    - MEDIUM
+    - LOW
+    - ACCEPTABLE
+
+ip_review:
+  asset_types:
+    - patents
+    - trademarks
+    - copyrights
+    - trade_secrets
+    - domain_names
+    - software_licenses
+  license_categories:
+    - permissive
+    - copyleft
+    - proprietary
+    - public_domain

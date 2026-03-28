@@ -1,0 +1,30 @@
+# Squad Manifest Template — AIOS Squad Format
+# Replace all {placeholder} values with your squad's specifics
+# Reference: docs/architecture/squad-structure.md
+
+# REQUIRED FIELDS
+name: {squad-name}                      # kebab-case, unique identifier (e.g., sales-pipeline-squad)
+version: 1.0.0                          # Semver — start at 1.0.0
+description: >-
+  {One to three sentences describing what the squad does,
+  who it's for, and its key capabilities. Value-focused,
+  not technical. This appears in marketplace listing.}
+author: {publisher-name}                # Display name for marketplace
+entry_agent: {chief-agent-slug}         # Filename without .md (e.g., sales-chief)
+slashPrefix: {camelCasePrefix}          # Unique CLI namespace (e.g., salesPipeline)
+
+# RECOMMENDED FIELDS
+short-title: {Display Name}            # Short name for UI (e.g., Sales Pipeline)
+tested: false                           # Set to true after validation passes
+updated_at: "{YYYY-MM-DDTHH:MM:SSZ}"   # ISO 8601 timestamp of last update
+
+# OPTIONAL: Activation settings
+settings:
+  activation:
+    show_greeting: true                 # Display agent greeting on activation
+    show_quick_commands: true           # Display command shortcuts
+
+# OPTIONAL: Metadata
+metadata:
+  version: "1.0.0"                      # Must match top-level version
+  score: 0                              # Populated after `squads check` validation

@@ -1,0 +1,174 @@
+# Catalog Audit Report: {{product_name}}
+
+**Date:** {{date}}
+**SKU:** {{sku}}
+**Category:** {{category}}
+**Analyst:** Cleo (Catalog Optimizer)
+
+---
+
+## Quality Score Summary
+
+**Overall Score: {{quality_score}}/100** — {{quality_label}}
+
+| Dimension          | Score   | Weight | Weighted | Status          |
+|--------------------|---------|--------|----------|-----------------|
+| SEO Title          | {{title_score}} | 20% | {{title_weighted}} | {{title_status}} |
+| SEO Description    | {{desc_score}} | 20% | {{desc_weighted}} | {{desc_status}} |
+| Images             | {{image_score}} | 20% | {{image_weighted}} | {{image_status}} |
+| Attributes         | {{attr_score}} | 15% | {{attr_weighted}} | {{attr_status}} |
+| Categorization     | {{cat_score}} | 15% | {{cat_weighted}} | {{cat_status}} |
+| Cross-Sell Mapping | {{xsell_score}} | 10% | {{xsell_weighted}} | {{xsell_status}} |
+
+---
+
+## Title Analysis
+
+### Current Title
+```
+{{current_title}}
+```
+
+### Issues Found
+{{#each title_issues}}
+- {{severity}}: {{description}}
+{{/each}}
+
+### Optimized Title
+```
+{{optimized_title}}
+```
+
+### Title Scorecard
+| Criteria          | Status | Notes                    |
+|-------------------|--------|--------------------------|
+| Length (30-70)     | {{title_length_status}} | {{title_length_note}} |
+| Primary keyword   | {{title_keyword_status}} | {{title_keyword_note}} |
+| Brand included    | {{title_brand_status}} | {{title_brand_note}} |
+| Structure (B+P+F) | {{title_structure_status}} | {{title_structure_note}} |
+
+---
+
+## Description Analysis
+
+### Current Description
+```
+{{current_description}}
+```
+
+### Issues Found
+{{#each desc_issues}}
+- {{severity}}: {{description}}
+{{/each}}
+
+### Optimized Description
+{{optimized_description}}
+
+### Description Scorecard
+| Criteria               | Status | Notes                    |
+|------------------------|--------|--------------------------|
+| Length (150-500)        | {{desc_length_status}} | {{desc_length_note}} |
+| Benefits included      | {{desc_benefits_status}} | {{desc_benefits_note}} |
+| Keywords (natural)     | {{desc_keywords_status}} | {{desc_keywords_note}} |
+| Scannability           | {{desc_scan_status}} | {{desc_scan_note}} |
+| Call to action         | {{desc_cta_status}} | {{desc_cta_note}} |
+
+---
+
+## Image Audit
+
+| Criteria            | Status | Details                      |
+|---------------------|--------|------------------------------|
+| Image count         | {{image_count_status}} | {{image_count}}/{{image_min}} minimum |
+| Primary image       | {{primary_image_status}} | {{primary_image_note}} |
+| Lifestyle image     | {{lifestyle_image_status}} | {{lifestyle_image_note}} |
+| Detail/close-up     | {{detail_image_status}} | {{detail_image_note}} |
+| Alt text present    | {{alt_text_status}} | {{alt_text_note}} |
+| Resolution          | {{resolution_status}} | {{resolution_note}} |
+
+### Image Recommendations
+{{#each image_recommendations}}
+- {{priority}}: {{description}}
+{{/each}}
+
+---
+
+## Attribute Completeness
+
+### Required Attributes
+| Attribute       | Status    | Current Value          |
+|-----------------|-----------|------------------------|
+{{#each required_attributes}}
+| {{name}}        | {{status}} | {{value}}             |
+{{/each}}
+
+### Missing Attributes
+{{#each missing_attributes}}
+- **{{name}}**: {{recommendation}}
+{{/each}}
+
+---
+
+## Categorization
+
+| Check               | Status | Details                      |
+|---------------------|--------|------------------------------|
+| Category correct    | {{category_correct}} | {{category_note}} |
+| Breadcrumb complete | {{breadcrumb_status}} | {{breadcrumb_note}} |
+| Tags present        | {{tags_status}} | {{tags_note}} |
+| Search filters      | {{filters_status}} | {{filters_note}} |
+
+{{#if category_correction}}
+### Category Correction
+**Current:** {{current_category}}
+**Recommended:** {{recommended_category}}
+**Reason:** {{category_reason}}
+{{/if}}
+
+---
+
+## Cross-Sell / Upsell Mapping
+
+### Current State
+{{cross_sell_current}}
+
+### Recommendations
+
+**Cross-Sell (Complementary Products):**
+{{#each cross_sell_suggestions}}
+- {{product}} — {{rationale}}
+{{/each}}
+
+**Upsell (Premium Alternatives):**
+{{#each upsell_suggestions}}
+- {{product}} — {{rationale}}
+{{/each}}
+
+**Bundle Opportunities:**
+{{#each bundle_suggestions}}
+- {{bundle_name}}: {{products}} — {{rationale}}
+{{/each}}
+
+---
+
+## Priority Actions
+
+| # | Priority | Action                          | Impact   | Effort  |
+|---|----------|---------------------------------|----------|---------|
+{{#each priority_actions}}
+| {{index}} | {{priority}} | {{action}} | {{impact}} | {{effort}} |
+{{/each}}
+
+---
+
+## SEO Keywords Recommendation
+
+| Keyword              | Search Volume | Difficulty | Current Use |
+|----------------------|--------------|------------|-------------|
+{{#each keywords}}
+| {{keyword}}          | {{volume}}   | {{difficulty}} | {{current_use}} |
+{{/each}}
+
+---
+
+*Generated by E-commerce Ops Squad | {{date}}*

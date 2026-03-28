@@ -1,0 +1,40 @@
+name: sales-pipeline-squad
+version: 1.0.0
+description: >-
+  AI agent squad that orchestrates B2B/B2C sales pipelines end-to-end.
+  Prospect research, BANT/MEDDIC qualification, personalized follow-up emails,
+  and pipeline analytics with funnel visualization. 5 specialized agents
+  working together to increase conversion and reduce manual sales work.
+author: Synkra
+entry_agent: sales-chief
+slashPrefix: salesPipeline
+short-title: Sales Pipeline
+tested: false
+updated_at: "2026-03-28T18:00:00Z"
+settings:
+  activation:
+    show_greeting: true
+    show_quick_commands: true
+metadata:
+  version: "1.0.0"
+  score: 0
+
+aios:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  agents:
+    - sales-chief.md
+    - prospector.md
+    - qualifier.md
+    - follow-up-writer.md
+    - pipeline-analyst.md
+  tasks:
+    - prospect-research.md
+    - qualify-lead.md
+    - write-followup.md
+    - pipeline-report.md
+  workflows:
+    - full-pipeline.md
+    - quick-outreach.md

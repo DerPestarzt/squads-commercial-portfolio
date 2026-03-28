@@ -1,0 +1,47 @@
+website_url: "https://example.com"
+industry: general
+target_market: national
+content_language: en
+
+competitors: []
+focus_keywords: []
+
+content_types:
+  - blog
+  - landing
+  - product
+  - pillar
+
+output_format: markdown
+
+audit:
+  check_crawlability: true
+  check_mobile: true
+  check_structured_data: true
+  check_core_web_vitals: true
+  check_page_speed: true
+  severity_levels:
+    - CRITICAL
+    - WARNING
+    - INFO
+
+keyword:
+  intent_types:
+    - informational
+    - navigational
+    - commercial
+    - transactional
+  include_long_tail: true
+  max_clusters: 20
+
+content:
+  min_word_count: 800
+  max_title_length: 60
+  max_meta_description_length: 160
+  heading_hierarchy: true
+
+performance:
+  tracking_period_days: 30
+  min_ctr_threshold: 0.02
+  cannibalization_detection: true
+  content_decay_threshold_days: 90

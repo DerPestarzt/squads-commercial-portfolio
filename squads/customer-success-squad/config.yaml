@@ -1,0 +1,84 @@
+###############################################################################
+# Customer Success Squad — Configuration
+# Adjust these values to match your product, scoring model, and preferences.
+###############################################################################
+
+# --- Product Context ---
+product_type: SaaS
+industry: technology
+contract_model: subscription  # subscription | usage-based | hybrid
+
+# --- Health Score Model ---
+health_score_model: usage+engagement+support
+health_dimensions:
+  usage_frequency:
+    weight: 0.25
+    source: product_analytics
+    description: "How often key features are used (DAU/MAU ratio)"
+  feature_adoption:
+    weight: 0.20
+    source: product_analytics
+    description: "Percentage of purchased features actively used"
+  support_tickets:
+    weight: 0.20
+    source: support_platform
+    description: "Volume, severity, and resolution time of support tickets"
+  nps_csat:
+    weight: 0.15
+    source: survey_tool
+    description: "Net Promoter Score and Customer Satisfaction scores"
+  engagement_trend:
+    weight: 0.20
+    source: product_analytics
+    description: "Login frequency, session duration, interaction depth over time"
+
+# --- Churn Thresholds ---
+churn_thresholds:
+  red:
+    max: 30
+    label: "Critical Risk"
+    action: "Immediate intervention required"
+  yellow:
+    min: 30
+    max: 70
+    label: "At Risk"
+    action: "Proactive outreach recommended"
+  green:
+    min: 70
+    label: "Healthy"
+    action: "Continue nurturing, explore expansion"
+
+# --- Segmentation ---
+segments:
+  enterprise:
+    arr_min: 100000
+    touch_model: high-touch
+    qbr_frequency: quarterly
+  mid_market:
+    arr_min: 25000
+    arr_max: 99999
+    touch_model: mid-touch
+    qbr_frequency: semi-annual
+  smb:
+    arr_max: 24999
+    touch_model: tech-touch
+    qbr_frequency: annual
+
+# --- Output Settings ---
+language: en
+output_format: markdown
+include_charts: true
+include_recommendations: true
+
+# --- QBR Settings ---
+qbr:
+  include_roi: true
+  include_benchmarks: true
+  include_expansion: true
+  lookback_period: 90  # days
+
+# --- Alerts ---
+alerts:
+  health_drop_threshold: 15  # points drop triggers alert
+  churn_risk_notify: true
+  renewal_window_days: 90

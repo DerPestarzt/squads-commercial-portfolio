@@ -1,0 +1,73 @@
+name: legal-diligence-squad
+version: 1.0.0
+slashPrefix: legalDiligence
+entry_agent: legal-chief
+description: >
+  Accelerates due diligence workflows, contract analysis, intellectual property
+  review, and M&A risk assessment. Provides structured analysis for decision
+  support with document categorization, clause-by-clause risk analysis, IP
+  portfolio assessment, and unified risk registers with go/no-go frameworks.
+  ALL outputs are for decision support only and do NOT constitute legal advice.
+author: Synkra
+
+agents:
+  - legal-chief
+  - due-diligence-analyst
+  - contract-reviewer
+  - ip-analyst
+  - risk-assessor
+
+tasks:
+  - due-diligence-review
+  - contract-deep-analysis
+  - ip-portfolio-review
+  - risk-consolidation
+  - dd-checklist-generator
+
+workflows:
+  - full-due-diligence
+  - quick-contract-review
+
+guardrails:
+  tier: 3
+  level: MAXIMUM
+  disclaimer_required: true
+  disclaimer: >
+    This squad provides structured analysis for DECISION SUPPORT only.
+    It does NOT constitute legal advice, legal opinion, or professional counsel.
+    ALL findings MUST be validated by a qualified attorney in the relevant
+    jurisdiction.
+
+metadata:
+  category: legal
+  tags:
+    - due-diligence
+    - M&A
+    - contracts
+    - intellectual-property
+    - risk-assessment
+    - corporate-law
+    - deal-analysis
+    - compliance
+  pricing: $99.99
+
+aios:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  agents:
+    - legal-chief.md
+    - due-diligence-analyst.md
+    - contract-reviewer.md
+    - ip-analyst.md
+    - risk-assessor.md
+  tasks:
+    - due-diligence-review.md
+    - contract-deep-analysis.md
+    - ip-portfolio-review.md
+    - risk-consolidation.md
+    - dd-checklist-generator.md
+  workflows:
+    - full-due-diligence.md
+    - quick-contract-review.md

@@ -1,0 +1,53 @@
+currency: BRL
+fiscal_year_start: January
+reporting_standard: IFRS
+company_size: startup
+industry: technology
+
+modules_enabled:
+  - reconciliation
+  - forecast
+  - reporting
+  - anomaly-detection
+
+language: en
+output_format: markdown
+
+forecast:
+  scenarios:
+    - optimistic
+    - base
+    - pessimistic
+  confidence_intervals:
+    - 80
+    - 95
+  default_horizon_months: 12
+
+reconciliation:
+  tolerance_threshold: 0.01
+  auto_match: true
+  match_criteria:
+    - date
+    - amount
+    - reference
+
+reporting:
+  report_types:
+    - income_statement
+    - balance_sheet
+    - cash_flow
+    - budget_vs_actual
+  comparison_periods: true
+  include_ratios: true
+
+anomaly_detection:
+  sensitivity: medium
+  methods:
+    - statistical
+    - rule_based
+    - pattern_matching
+  severity_levels:
+    - CRITICAL
+    - HIGH
+    - MEDIUM
+    - LOW

@@ -1,0 +1,68 @@
+name: seo-growth-squad
+version: 1.0.0
+slashPrefix: seoGrowth
+entry_agent: seo-chief
+description: >
+  Executes technical SEO audits, keyword strategy development, content
+  optimization, and performance monitoring. Covers crawlability, Core Web
+  Vitals, structured data, keyword clustering by search intent, pillar-cluster
+  content architecture, and ongoing ranking/traffic analysis with actionable
+  recommendations.
+author: Synkra
+
+agents:
+  - seo-chief
+  - technical-auditor
+  - keyword-strategist
+  - content-optimizer
+  - performance-analyst
+
+tasks:
+  - site-audit
+  - keyword-research
+  - content-brief
+  - page-optimization
+  - seo-report
+
+workflows:
+  - full-seo-strategy
+  - quick-optimize
+
+guardrails:
+  tier: 1
+  level: STANDARD
+  disclaimer_required: false
+
+metadata:
+  category: marketing
+  tags:
+    - SEO
+    - technical-seo
+    - keyword-research
+    - content-optimization
+    - core-web-vitals
+    - search-intent
+    - organic-traffic
+    - SERP
+  pricing: $34.99
+
+aios:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  agents:
+    - seo-chief.md
+    - technical-auditor.md
+    - keyword-strategist.md
+    - content-optimizer.md
+    - performance-analyst.md
+  tasks:
+    - site-audit.md
+    - keyword-research.md
+    - content-brief.md
+    - page-optimization.md
+    - seo-report.md
+  workflows:
+    - full-seo-strategy.md
+    - quick-optimize.md

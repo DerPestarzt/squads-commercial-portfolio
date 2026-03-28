@@ -1,0 +1,68 @@
+name: compliance-guardian-squad
+version: 1.0.0
+slashPrefix: complianceGuard
+entry_agent: compliance-chief
+description: >
+  Audits LGPD/GDPR/SOX compliance posture, identifies regulatory gaps,
+  and generates mandatory documentation including DPIAs, privacy policies,
+  ROPA records, and incident response plans. Covers multi-jurisdictional
+  regulatory frameworks with severity-classified findings and actionable
+  remediation roadmaps.
+author: Synkra
+
+agents:
+  - compliance-chief
+  - privacy-auditor
+  - regulation-analyst
+  - policy-writer
+  - compliance-trainer
+
+tasks:
+  - compliance-audit
+  - gap-analysis
+  - generate-dpia
+  - policy-generation
+  - incident-response-plan
+
+workflows:
+  - full-compliance-audit
+  - quick-dpia
+
+guardrails:
+  tier: 3
+  level: MAXIMUM
+  disclaimer_required: true
+
+metadata:
+  category: compliance
+  tags:
+    - LGPD
+    - GDPR
+    - SOX
+    - HIPAA
+    - PCI-DSS
+    - privacy
+    - data-protection
+    - audit
+  pricing: $79.99
+
+aios:
+  minVersion: "2.1.0"
+  type: squad
+
+components:
+  agents:
+    - compliance-chief.md
+    - privacy-auditor.md
+    - regulation-analyst.md
+    - policy-writer.md
+    - compliance-trainer.md
+  tasks:
+    - compliance-audit.md
+    - gap-analysis.md
+    - generate-dpia.md
+    - policy-generation.md
+    - incident-response-plan.md
+  workflows:
+    - full-compliance-audit.md
+    - quick-dpia.md

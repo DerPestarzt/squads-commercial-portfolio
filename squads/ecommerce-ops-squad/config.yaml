@@ -1,0 +1,102 @@
+###############################################################################
+# E-commerce Ops Squad — Configuration
+# Adjust these values to match your store, pricing model, and preferences.
+###############################################################################
+
+# --- Platform ---
+platform: shopify
+platform_version: "2.0"
+store_url: ""  # Set your store URL
+
+# --- Currency & Locale ---
+currency: USD
+currency_symbol: "$"
+locale: en-US
+tax_inclusive: false
+
+# --- Product Categories ---
+categories:
+  - electronics
+  - clothing
+  - home-garden
+  - beauty
+  - sports
+  - food-beverage
+  - toys
+  - automotive
+  - books
+  - health
+
+# --- Pricing Strategy ---
+pricing_strategy: competitive
+pricing_rules:
+  min_margin_pct: 15
+  max_margin_pct: 70
+  competitive_range_pct: 5  # Stay within 5% of competitor average
+  rounding: psychological   # psychological | exact | round-up
+  psychological_endings:
+    - ".99"
+    - ".95"
+    - ".00"
+
+# --- Pricing Thresholds ---
+margin_thresholds:
+  critical:
+    max: 10
+    label: "Margin at Risk"
+    action: "Price increase or cost reduction needed"
+  low:
+    min: 10
+    max: 20
+    label: "Below Target"
+    action: "Review pricing structure"
+  healthy:
+    min: 20
+    max: 50
+    label: "On Target"
+    action: "Monitor and optimize"
+  premium:
+    min: 50
+    label: "High Margin"
+    action: "Validate competitive positioning"
+
+# --- Catalog Settings ---
+catalog:
+  seo_min_title_length: 30
+  seo_max_title_length: 70
+  seo_min_description_length: 150
+  seo_max_description_length: 500
+  required_images_min: 3
+  required_attributes:
+    - title
+    - description
+    - price
+    - category
+    - images
+    - sku
+
+# --- Review Analysis ---
+reviews:
+  sentiment_threshold_positive: 0.6
+  sentiment_threshold_negative: -0.3
+  min_reviews_for_analysis: 5
+  response_sla_hours: 24
+  priority_keywords:
+    - "defective"
+    - "broken"
+    - "refund"
+    - "worst"
+    - "scam"
+    - "dangerous"
+
+# --- Competitive Monitoring ---
+competitors:
+  max_tracked: 10
+  price_alert_threshold_pct: 10  # Alert if competitor is 10%+ cheaper
+  check_frequency: weekly
+
+# --- Output Settings ---
+language: en
+output_format: markdown
+include_charts: true
+include_recommendations: true

@@ -1,0 +1,18 @@
+name: sales-pipeline-squad
+version: 1.0.0
+
+# Domain-specific settings
+industry: SaaS                    # Target industry (SaaS, E-commerce, Services, Tech, Finance)
+target_market: B2B                # B2B or B2C
+pipeline_stages:                  # Customizable pipeline stages
+  - prospecting
+  - qualification
+  - proposal
+  - negotiation
+  - closed-won
+qualification_framework: BANT     # BANT, MEDDIC, or SPIN
+email_tone: professional          # professional, casual, technical
+
+# Common settings
+language: en                      # Output language (en/pt-br)
+output_format: markdown           # Output format
