@@ -2,7 +2,7 @@
 task: keywordResearch()
 responsavel: "Keyword Strategist"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: industry_topic
     tipo: string
@@ -32,6 +32,7 @@ Checklist:
   - Build pillar-cluster topic hierarchy
   - Rank opportunities by priority score
 ---
+
 
 ## Task Definition (AIOX Task Format V1.0)
 

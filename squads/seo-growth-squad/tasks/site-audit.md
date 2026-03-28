@@ -2,7 +2,7 @@
 task: siteAudit()
 responsavel: "Technical Auditor"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: url
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Classify findings by severity
   - Generate prioritized fix list with effort estimates
 ---
+
 
 ## Task Definition (AIOX Task Format V1.0)
 

@@ -2,6 +2,9 @@ name: compliance-guardian-squad
 version: 1.0.0
 slashPrefix: complianceGuard
 entry_agent: compliance-chief
+short-title: Compliance Guardian
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   Audits LGPD/GDPR/SOX compliance posture, identifies regulatory gaps,
   and generates mandatory documentation including DPIAs, privacy policies,
@@ -34,6 +37,8 @@ guardrails:
   disclaimer_required: true
 
 metadata:
+  version: "1.0.0"
+  score: 9.5
   category: compliance
   tags:
     - LGPD
@@ -44,6 +49,8 @@ metadata:
     - privacy
     - data-protection
     - audit
+    - regulatory
+    - DPIA
   pricing: $79.99
 
 aios:

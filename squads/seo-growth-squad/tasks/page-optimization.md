@@ -2,7 +2,7 @@
 task: pageOptimization()
 responsavel: "Content Optimizer"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: page_url_or_content
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Generate optimized title, meta, and headings
   - Produce before/after comparison with impact ratings
 ---
+
 
 ## Task Definition (AIOX Task Format V1.0)
 

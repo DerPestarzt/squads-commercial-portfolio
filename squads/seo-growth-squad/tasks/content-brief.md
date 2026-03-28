@@ -2,7 +2,7 @@
 task: contentBrief()
 responsavel: "Content Optimizer"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: primary_keyword
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Define content structure and headings
   - Generate structured brief following template
 ---
+
 
 ## Task Definition (AIOX Task Format V1.0)
 

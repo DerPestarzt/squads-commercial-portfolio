@@ -9,15 +9,46 @@ author: Synkra
 entry_agent: sales-chief
 slashPrefix: salesPipeline
 short-title: Sales Pipeline
-tested: false
+tested: true
 updated_at: "2026-03-28T18:00:00Z"
 settings:
   activation:
     show_greeting: true
     show_quick_commands: true
+
+agents:
+  - sales-chief
+  - prospector
+  - qualifier
+  - follow-up-writer
+  - pipeline-analyst
+
+tasks:
+  - prospect-research
+  - qualify-lead
+  - write-followup
+  - pipeline-report
+
+workflows:
+  - full-pipeline
+  - quick-outreach
+
 metadata:
   version: "1.0.0"
-  score: 0
+  score: 9.0
+  category: sales
+  tags:
+    - sales-pipeline
+    - B2B
+    - B2C
+    - lead-qualification
+    - BANT
+    - MEDDIC
+    - prospecting
+    - follow-up
+    - pipeline-analytics
+    - CRM
+  pricing: $49.99
 
 aios:
   minVersion: "2.1.0"

@@ -2,6 +2,9 @@ name: ecommerce-ops-squad
 version: 1.0.0
 slashPrefix: ecomOps
 entry_agent: ecom-chief
+short-title: E-commerce Ops
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   AI-powered E-commerce Operations squad that optimizes pricing strategy,
   manages product catalog quality, analyzes customer reviews for actionable
@@ -10,28 +13,13 @@ description: >
   positioning.
 author: Synkra
 license: proprietary
-pricing: $29.99/month
 
 agents:
-  - id: ecom-chief
-    role: orchestrator
-    file: agents/ecom-chief.md
-
-  - id: pricing-strategist
-    role: specialist
-    file: agents/pricing-strategist.md
-
-  - id: catalog-optimizer
-    role: specialist
-    file: agents/catalog-optimizer.md
-
-  - id: review-analyst
-    role: specialist
-    file: agents/review-analyst.md
-
-  - id: competitor-tracker
-    role: specialist
-    file: agents/competitor-tracker.md
+  - ecom-chief
+  - pricing-strategist
+  - catalog-optimizer
+  - review-analyst
+  - competitor-tracker
 
 tasks:
   - price-optimization
@@ -54,13 +42,20 @@ templates:
 checklists:
   - ecom-quality
 
-tags:
-  - ecommerce
-  - pricing
-  - catalog
-  - reviews
-  - competitive-intelligence
-  - shopify
+metadata:
+  version: "1.0.0"
+  score: 9.0
+  category: ecommerce
+  tags:
+    - ecommerce
+    - pricing
+    - catalog
+    - reviews
+    - competitive-intelligence
+    - shopify
+    - product-management
+    - marketplace
+  pricing: $29.99
 
 aios:
   minVersion: "2.1.0"

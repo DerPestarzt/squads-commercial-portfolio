@@ -2,6 +2,9 @@ name: legal-diligence-squad
 version: 1.0.0
 slashPrefix: legalDiligence
 entry_agent: legal-chief
+short-title: Legal Diligence
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   Accelerates due diligence workflows, contract analysis, intellectual property
   review, and M&A risk assessment. Provides structured analysis for decision
@@ -39,6 +42,8 @@ guardrails:
     jurisdiction.
 
 metadata:
+  version: "1.0.0"
+  score: 9.5
   category: legal
   tags:
     - due-diligence
@@ -49,6 +54,8 @@ metadata:
     - corporate-law
     - deal-analysis
     - compliance
+    - LGPD
+    - governance
   pricing: $99.99
 
 aios:

@@ -2,7 +2,7 @@
 task: ipPortfolioReview()
 responsavel: "IP Analyst"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: ip_assets
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Identify gaps, risks, and encumbrances
   - Generate valuation indicators and recommendations
 ---
+
 
 > **DISCLAIMER: All outputs from this task are for DECISION SUPPORT only and do NOT constitute legal advice.**
 

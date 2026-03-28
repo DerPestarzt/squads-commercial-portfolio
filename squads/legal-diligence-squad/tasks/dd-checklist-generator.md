@@ -2,7 +2,7 @@
 task: ddChecklistGenerator()
 responsavel: "Due Diligence Analyst"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: deal_type
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Include jurisdiction-specific requirements
   - Generate document request list
 ---
+
 
 > **DISCLAIMER: All outputs from this task are for DECISION SUPPORT only and do NOT constitute legal advice.**
 

@@ -2,6 +2,9 @@ name: seo-growth-squad
 version: 1.0.0
 slashPrefix: seoGrowth
 entry_agent: seo-chief
+short-title: SEO Growth
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   Executes technical SEO audits, keyword strategy development, content
   optimization, and performance monitoring. Covers crawlability, Core Web
@@ -34,6 +37,8 @@ guardrails:
   disclaimer_required: false
 
 metadata:
+  version: "1.0.0"
+  score: 9.5
   category: marketing
   tags:
     - SEO
@@ -44,6 +49,8 @@ metadata:
     - search-intent
     - organic-traffic
     - SERP
+    - Google
+    - content-strategy
   pricing: $34.99
 
 aios:

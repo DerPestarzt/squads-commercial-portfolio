@@ -2,7 +2,7 @@
 task: contractDeepAnalysis()
 responsavel: "Contract Reviewer"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: contract_text
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Compare against market standard terms
   - Generate negotiation suggestions
 ---
+
 
 > **DISCLAIMER: All outputs from this task are for DECISION SUPPORT only and do NOT constitute legal advice.**
 

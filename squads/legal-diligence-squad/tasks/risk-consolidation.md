@@ -2,7 +2,7 @@
 task: riskConsolidation()
 responsavel: "Risk Assessor"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: findings
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Score each risk by likelihood and impact
   - Generate decision-ready executive summary
 ---
+
 
 > **DISCLAIMER: All outputs from this task are for DECISION SUPPORT only and do NOT constitute legal advice.**
 

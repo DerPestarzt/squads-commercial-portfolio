@@ -2,6 +2,9 @@ name: finance-autopilot-squad
 version: 1.0.0
 slashPrefix: finAutopilot
 entry_agent: finance-chief
+short-title: Finance Autopilot
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   Automates financial reconciliation, forecasting with 3-scenario projections,
   financial reporting (DRE/Income Statement, Balance Sheet, Cash Flow),
@@ -33,6 +36,8 @@ guardrails:
   disclaimer_required: true
 
 metadata:
+  version: "1.0.0"
+  score: 9.5
   category: finance
   tags:
     - reconciliation
@@ -42,6 +47,8 @@ metadata:
     - budget-analysis
     - IFRS
     - cash-flow
+    - DRE
+    - startup-finance
   pricing: $59.99
 
 aios:

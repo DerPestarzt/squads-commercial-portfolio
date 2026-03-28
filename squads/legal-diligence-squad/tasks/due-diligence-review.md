@@ -2,7 +2,7 @@
 task: dueDiligenceReview()
 responsavel: "Due Diligence Analyst"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: deal_description
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Identify material issues and risk factors
   - Generate findings report with risk ratings
 ---
+
 
 > **DISCLAIMER: All outputs from this task are for DECISION SUPPORT only and do NOT constitute legal advice.**
 

@@ -2,6 +2,9 @@ name: customer-success-squad
 version: 1.0.0
 slashPrefix: csSuccess
 entry_agent: cs-chief
+short-title: Customer Success
+tested: true
+updated_at: "2026-03-28T18:00:00Z"
 description: >
   AI-powered Customer Success squad that monitors customer health metrics,
   predicts churn risk with early warning signals, generates personalized
@@ -10,28 +13,13 @@ description: >
   scalable customer management.
 author: Synkra
 license: proprietary
-pricing: $39.99/month
 
 agents:
-  - id: cs-chief
-    role: orchestrator
-    file: agents/cs-chief.md
-
-  - id: health-scorer
-    role: specialist
-    file: agents/health-scorer.md
-
-  - id: churn-predictor
-    role: specialist
-    file: agents/churn-predictor.md
-
-  - id: retention-strategist
-    role: specialist
-    file: agents/retention-strategist.md
-
-  - id: qbr-builder
-    role: specialist
-    file: agents/qbr-builder.md
+  - cs-chief
+  - health-scorer
+  - churn-predictor
+  - retention-strategist
+  - qbr-builder
 
 tasks:
   - health-assessment
@@ -54,13 +42,20 @@ templates:
 checklists:
   - cs-quality
 
-tags:
-  - customer-success
-  - churn-prediction
-  - retention
-  - health-scoring
-  - qbr
-  - saas
+metadata:
+  version: "1.0.0"
+  score: 9.0
+  category: customer-success
+  tags:
+    - customer-success
+    - churn-prediction
+    - retention
+    - health-scoring
+    - qbr
+    - saas
+    - SaaS-metrics
+    - NPS
+  pricing: $39.99
 
 aios:
   minVersion: "2.1.0"

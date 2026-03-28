@@ -2,7 +2,7 @@
 task: seoReport()
 responsavel: "Performance Analyst"
 responsavel_type: Agente
-atomic_layer: Runtime
+atomic_layer: Molecule
 Entrada:
   - nome: performance_data
     tipo: string
@@ -23,6 +23,7 @@ Checklist:
   - Identify wins, issues, and opportunities
   - Generate dashboard with actionable items
 ---
+
 
 ## Task Definition (AIOX Task Format V1.0)
 
